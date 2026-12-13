@@ -74,7 +74,7 @@ const Navbar = () => {
         <Link href="/background" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold font-subtitle">Background</Link>
         <Link href="/events" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold font-subtitle">Events</Link>
         <Link href="/schedule" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold font-subtitle">Schedule</Link>
-        <Link href="/registration" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold font-subtitle">Registration</Link>
+        {/* <Link href="/registration" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold font-subtitle">Registration</Link> */}
         <Link href="/pairings-results" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold font-subtitle">Pairings/Results</Link>
         <Link href="/accommodation" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold font-subtitle">Accommodation</Link>
         <Link href="/merchandise" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold font-subtitle">Merchandise</Link>
