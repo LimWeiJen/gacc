@@ -31,6 +31,13 @@ const jost = Jost({
 export const metadata: Metadata = {
   title: "28th GACC",
   description: "28th Grand Asian Chess Challenge",
+  icons: [
+    {
+      url: "/images/28th gacc logo.png",
+      sizes: "any",
+      type: "image/png",
+    },
+  ],
 };
 
 export default function RootLayout({

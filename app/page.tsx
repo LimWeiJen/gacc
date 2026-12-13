@@ -1,5 +1,4 @@
 import Image from "next/image";
-import ImagePlaceholder from "../components/ImagePlaceholder";
 import Link from 'next/link';
 import HeroSlider from "../components/HeroSlider";
 import HeroPhoto1 from "@/public/images/home/group photo 1.webp"
@@ -7,6 +6,12 @@ import HeroPhoto2 from "@/public/images/home/IMG_3101.webp"
 import HeroPhoto3 from "@/public/images/home/DSC03322.webp"
 import HeroPhoto4 from "@/public/images/home/IMG_3164.webp"
 import IntroPhoto from '@/public/images/home/the grand asian chess challenge.webp'
+import Logo from "@/public/images/28th gacc logo.png"
+import Poster1 from "@/public/images/registration/registration posters/1.png"
+import Poster2 from "@/public/images/registration/registration posters/2.png"
+import Poster3 from "@/public/images/registration/registration posters/3.png"
+import Poster4 from "@/public/images/registration/registration posters/4.png"
+import Poster5 from "@/public/images/registration/registration posters/5.png"
 
 export default function Home() {
   return (
@@ -24,7 +29,7 @@ export default function Home() {
             </h1>
           </div>
           <p className="font-subtitle text-white text-xl md:text-2xl mt-4 font-bold drop-shadow-md tracking-wider">
-            from 24 May 2027 to 30 May 2027
+            20 May - 21 May, 30 May - 3 June
           </p>
         </div>
       </section>
@@ -35,36 +40,36 @@ export default function Home() {
           28TH GACC EVENTS
         </h2>
         
-        <Link href="/registration" className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold px-12 py-3 rounded-full uppercase tracking-widest text-sm transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mb-20 inline-block">
+        <Link href="/events" className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold px-12 py-3 rounded-full uppercase tracking-widest text-sm transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mb-20 inline-block">
           REGISTER NOW!
         </Link>
 
         <div className="flex flex-wrap justify-center gap-6 w-full max-w-7xl">
           <Link href="/events" className="w-full sm:w-[calc(50%-1.5rem)] lg:w-[calc(20%-1.5rem)] aspect-[4/5] hover:scale-105 transition-transform duration-300">
-            <ImagePlaceholder text="Classical Open Poster" className="w-full h-full rounded-xl overflow-hidden border-2 border-blue-900 bg-blue-950/50" />
+            <Image src={Poster1} alt="Rapid Team Poster" className="w-full h-full rounded-xl overflow-hidden border-2" />
           </Link>
           <Link href="/events" className="w-full sm:w-[calc(50%-1.5rem)] lg:w-[calc(20%-1.5rem)] aspect-[4/5] hover:scale-105 transition-transform duration-300">
-            <ImagePlaceholder text="Rapid Age Group Poster" className="w-full h-full rounded-xl overflow-hidden border-2 border-blue-900 bg-blue-950/50" />
+            <Image src={Poster2} alt="Rapid Age Group Poster" className="w-full h-full rounded-xl overflow-hidden border-2" />
           </Link>
           <Link href="/events" className="w-full sm:w-[calc(50%-1.5rem)] lg:w-[calc(20%-1.5rem)] aspect-[4/5] hover:scale-105 transition-transform duration-300">
-            <ImagePlaceholder text="Rapid Open Poster" className="w-full h-full rounded-xl overflow-hidden border-2 border-blue-900 bg-blue-950/50" />
+            <Image src={Poster3} alt="Rapid Open Poster" className="w-full h-full rounded-xl overflow-hidden border-2" />
           </Link>
           <Link href="/events" className="w-full sm:w-[calc(50%-1.5rem)] lg:w-[calc(20%-1.5rem)] aspect-[4/5] hover:scale-105 transition-transform duration-300">
-            <ImagePlaceholder text="Blitz Poster" className="w-full h-full rounded-xl overflow-hidden border-2 border-blue-900 bg-blue-950/50" />
+            <Image src={Poster4} alt="Blitz Poster" className="w-full h-full rounded-xl overflow-hidden border-2" />
           </Link>
           <Link href="/events" className="w-full sm:w-[calc(50%-1.5rem)] lg:w-[calc(20%-1.5rem)] aspect-[4/5] hover:scale-105 transition-transform duration-300">
-            <ImagePlaceholder text="Rapid Team Poster" className="w-full h-full rounded-xl overflow-hidden border-2 border-blue-900 bg-blue-950/50" />
+            <Image src={Poster5} alt="Classical Open Poster" className="w-full h-full rounded-xl overflow-hidden border-2" />
           </Link>
         </div>
       </section>
 
       {/* Introduction Section */}
-      <section className="relative w-full py-24 px-6 md:px-24 flex items-center justify-center min-h-[60vh]">
+      <section className="relative w-full py-24 px-6 md:px-24 flex items-center justify-center min-h-[60vh] bg-linear-to-r from-white via-[#eeb24266] to-black">
         <Image src={IntroPhoto} alt="Background Image (Chess players in hall)" className="absolute inset-0 w-full h-full opacity-30 border-none !p-0 object-cover" />
         
         <div className="relative z-10 flex flex-col md:flex-row items-center gap-12 w-full max-w-6xl">
           <div className="w-full md:w-1/3 flex justify-center shrink-0">
-            <ImagePlaceholder text="28th GACC Logo" className="w-64 h-80 rotate-[-15deg] border-gold text-gold" />
+            <Image src={Logo} alt="28th GACC Logo" className="w-80 h-80 border-gold text-gold" />
           </div>
           <div className="w-full md:w-2/3 flex flex-col gap-6">
             <h3 className="font-main-title font-bold text-gold text-3xl md:text-4xl tracking-wide leading-tight">

@@ -78,7 +78,7 @@ export default function Background() {
         {/* Background Row 3: GACC */}
         <div className="flex flex-col md:flex-row items-center gap-12 w-full max-w-6xl">
           <div className="w-full md:w-1/2 flex justify-center">
-            <Image src={Logo} alt="Logo" className="w-full max-w-xs aspect-square border-none !p-0 !bg-transparent" />
+            <Image src={Logo} alt="Logo" className="w-40 max-w-xs aspect-square border-none !p-0 !bg-transparent" />
           </div>
           <div className="w-full md:w-1/2 text-sm md:text-base font-content text-gray-300 leading-relaxed space-y-4 flex flex-col items-center">
             <h3 className="font-main-title text-white text-2xl md:text-3xl font-bold text-center tracking-wide">
@@ -217,9 +217,9 @@ export default function Background() {
         <div className="flex flex-col items-center gap-2 mt-12">
           <h2 className="font-bold text-center text-gold text-2xl md:text-2xl tracking-wide leading-tight">CONTACT INFORMATION</h2>
           <p className="font-content text-gray-300 text-sm md:text-base text-center leading-loose">
-            John Doe (Director of Sponsorship) - 012-3456789<br/>
-            Jane Doe (Vice Director of Sponsorship) - 012-3456789<br/>
-            Email: sponsorship.gacc@gmail.com
+            POORVITHA A/P PUVANESWARAN (Head of Marketing and Sponsorship) - 017-5310878<br/>
+            MOHANDASS A/L MURUGAN (Head of Marketing and Sponsorship) - 012-3456789<br/>
+            Email: marketingsponsorshipgacc28@gmail.com
           </p>
         </div>
       </section>

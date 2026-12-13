@@ -22,8 +22,8 @@ export default function PairingsResults() {
           {/* Left Column */}
           <div className="flex flex-col gap-16">
             <div className="flex flex-col gap-4 items-start">
-              <h3 className="font-main-title text-gold text-2xl font-bold uppercase tracking-wider">EVENT 1 - CLASSICAL OPEN</h3>
-              <p className="font-button text-white text-lg font-bold mb-2">24 - 27 MAY 2027</p>
+              <h3 className="font-main-title text-gold text-2xl font-bold uppercase tracking-wider">EVENT 1 - RAPID TEAM</h3>
+              <p className="font-button text-white text-lg font-bold mb-2">20 MAY 2027</p>
               <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold px-8 py-2.5 rounded-full uppercase tracking-widest text-sm transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)]">
                 CHECK MY PAIRINGS
               </button>
@@ -31,7 +31,7 @@ export default function PairingsResults() {
 
             <div className="flex flex-col gap-4 items-start">
               <h3 className="font-main-title text-gold text-2xl font-bold uppercase tracking-wider">EVENT 2 - RAPID AGE GROUP</h3>
-              <p className="font-button text-white text-lg font-bold mb-4">28 MAY 2027</p>
+              <p className="font-button text-white text-lg font-bold mb-4">21 MAY 2027</p>
               
               <div className="flex flex-col gap-3 w-full sm:w-auto">
                 <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold px-8 py-2.5 rounded-full uppercase tracking-widest text-sm transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] text-left sm:text-center">
@@ -57,7 +57,7 @@ export default function PairingsResults() {
           <div className="flex flex-col gap-16">
             <div className="flex flex-col gap-4 items-start">
               <h3 className="font-main-title text-gold text-2xl font-bold uppercase tracking-wider">EVENT 3 - RAPID OPEN</h3>
-              <p className="font-button text-white text-lg font-bold mb-2">29 MAY 2027</p>
+              <p className="font-button text-white text-lg font-bold mb-2">30 MAY 2027</p>
               <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold px-8 py-2.5 rounded-full uppercase tracking-widest text-sm transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)]">
                 CHECK MY PAIRINGS
               </button>
@@ -65,15 +65,15 @@ export default function PairingsResults() {
 
             <div className="flex flex-col gap-4 items-start">
               <h3 className="font-main-title text-gold text-2xl font-bold uppercase tracking-wider">EVENT 4 - BLITZ</h3>
-              <p className="font-button text-white text-lg font-bold mb-2">29 MAY 2027</p>
+              <p className="font-button text-white text-lg font-bold mb-2">30 MAY 2027</p>
               <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold px-8 py-2.5 rounded-full uppercase tracking-widest text-sm transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)]">
                 CHECK MY PAIRINGS
               </button>
             </div>
 
             <div className="flex flex-col gap-4 items-start">
-              <h3 className="font-main-title text-gold text-2xl font-bold uppercase tracking-wider">EVENT 5 - RAPID TEAM</h3>
-              <p className="font-button text-white text-lg font-bold mb-2">30 MAY 2027</p>
+              <h3 className="font-main-title text-gold text-2xl font-bold uppercase tracking-wider">EVENT 5 - CLASSICAL OPEN</h3>
+              <p className="font-button text-white text-lg font-bold mb-2">31 MAY - 3 JUNE 2027</p>
               <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold px-8 py-2.5 rounded-full uppercase tracking-widest text-sm transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)]">
                 CHECK MY PAIRINGS
               </button>

@@ -4,7 +4,8 @@ import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { FaSearch, FaBars, FaTimes } from 'react-icons/fa';
-import Logo from '@/public/images/home/GACC logo.webp'
+import Logo from '@/public/images/28th gacc logo.png'
+import LogoWhite from "@/public/images/Transparent bg white logo 28th gacc.png"
 import SearchModal from './SearchModal';
 
 const Navbar = () => {
@@ -28,8 +29,8 @@ const Navbar = () => {
       <div className="w-full bg-black py-4 px-6 md:px-12 flex items-center justify-between relative z-50">
         <Link href="/" className="flex items-center gap-4 hover:opacity-80 transition-opacity z-50">
           {/* Logo Placeholder */}
-          <div className="w-10 h-12 flex items-center justify-center rounded-sm">
-            <Image src={Logo} alt="GACC Logo" />
+          <div className="flex items-center justify-center rounded-sm">
+            <Image className='w-10 h-10' src={LogoWhite} alt="GACC Logo" />
           </div>
           <span className="font-button text-white font-bold uppercase text-sm md:text-2xl">
             28th Grand Asian Chess Challenge (GACC)
@@ -59,7 +60,7 @@ const Navbar = () => {
         <Link href="/background" className="text-white hover:text-gold font-subtitle">Background</Link>
         <Link href="/events" className="text-white hover:text-gold font-subtitle">Events</Link>
         <Link href="/schedule" className="text-white hover:text-gold font-subtitle">Schedule</Link>
-        <Link href="/registration" className="text-white hover:text-gold font-subtitle">Registration</Link>
+        {/* <Link href="/registration" className="text-white hover:text-gold font-subtitle">Registration</Link> */}
         <Link href="/pairings-results" className="text-white hover:text-gold font-subtitle">Pairings/Results</Link>
         <Link href="/accommodation" className="text-white hover:text-gold font-subtitle">Accommodation</Link>
         <Link href="/merchandise" className="text-white hover:text-gold font-subtitle">Merchandise</Link>

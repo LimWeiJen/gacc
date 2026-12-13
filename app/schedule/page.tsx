@@ -23,42 +23,23 @@ interface EventSchedule {
 const scheduleData: EventSchedule[] = [
   {
     number: 1,
-    title: "EVENT 1 - CLASSICAL OPEN",
-    date: "24 - 27 MAY 2027",
-    timeControl: "60 + 30",
+    title: "EVENT 1 - RAPID TEAM",
+    date: "20 MAY 2027",
+    timeControl: "15 + 5",
     days: [
       {
-        dayTitle: "24 MAY 2027",
+        dayTitle: "20 MAY 2027",
         items: [
-          { time: "1300 - 1400", activity: "PLAYER’S BRIEFING" },
-          { time: "1400 - 1700", activity: "ROUND 1" },
-        ],
-      },
-      {
-        dayTitle: "25 MAY 2027",
-        items: [
-          { time: "0830 - 1200", activity: "ROUND 2" },
-          { time: "1200 - 1300", activity: "BREAK" },
-          { time: "1300 - 1630", activity: "ROUND 3" },
-          { time: "1630 - 2000", activity: "ROUND 4" },
-        ],
-      },
-      {
-        dayTitle: "26 MAY 2027",
-        items: [
-          { time: "0830 - 1200", activity: "ROUND 5" },
-          { time: "1200 - 1300", activity: "BREAK" },
-          { time: "1300 - 1630", activity: "ROUND 6" },
-          { time: "1630 - 2000", activity: "ROUND 7" },
-        ],
-      },
-      {
-        dayTitle: "27 MAY 2027",
-        items: [
-          { time: "0830 - 1200", activity: "ROUND 8" },
-          { time: "1200 - 1430", activity: "BREAK" },
-          { time: "1430 - 1800", activity: "ROUND 9" },
-          { time: "1800 - 2000", activity: "PRIZE GIVING" },
+          { time: "0830 - 0900", activity: "PLAYER’S BRIEFING" },
+          { time: "0900 - 1000", activity: "ROUND 1" },
+          { time: "1000 - 1100", activity: "ROUND 2" },
+          { time: "1100 - 1200", activity: "ROUND 3" },
+          { time: "1200 - 1300", activity: "ROUND 4" },
+          { time: "1300 - 1430", activity: "LUNCH" },
+          { time: "1430 - 1530", activity: "ROUND 5" },
+          { time: "1530 - 1630", activity: "ROUND 6" },
+          { time: "1630 - 1730", activity: "ROUND 7" },
+          { time: "1800 - 1900", activity: "PRIZE GIVING" },
         ],
       },
     ],
@@ -66,11 +47,11 @@ const scheduleData: EventSchedule[] = [
   {
     number: 2,
     title: "EVENT 2 - RAPID AGE GROUP",
-    date: "28 MAY 2027",
+    date: "21 MAY 2027",
     timeControl: "15 + 5",
     days: [
       {
-        dayTitle: "28 MAY 2027",
+        dayTitle: "21 MAY 2027",
         items: [
           { time: "0830 - 0900", activity: "PLAYER’S BRIEFING" },
           { time: "0900 - 0950", activity: "ROUND 1" },
@@ -89,11 +70,11 @@ const scheduleData: EventSchedule[] = [
   {
     number: 3,
     title: "EVENT 3 - RAPID OPEN",
-    date: "29 MAY 2027",
+    date: "30 MAY 2027",
     timeControl: "15 + 5",
     days: [
       {
-        dayTitle: "29 MAY 2027",
+        dayTitle: "30 MAY 2027",
         items: [
           { time: "0830 - 0900", activity: "PLAYER’S BRIEFING" },
           { time: "0900 - 0950", activity: "ROUND 1" },
@@ -112,46 +93,65 @@ const scheduleData: EventSchedule[] = [
   {
     number: 4,
     title: "EVENT 4 - BLITZ",
-    date: "29 MAY 2027",
+    date: "30 MAY 2027",
     timeControl: "3 + 2",
     days: [
       {
-        dayTitle: "29 MAY 2027",
+        dayTitle: "30 MAY 2027",
         items: [
-          { time: "1800 - 1815", activity: "ROUND 1" },
-          { time: "1815 - 1830", activity: "ROUND 2" },
-          { time: "1830 - 1845", activity: "ROUND 3" },
-          { time: "1845 - 1900", activity: "ROUND 4" },
-          { time: "1900 - 1915", activity: "ROUND 5" },
-          { time: "1915 - 1940", activity: "BREAK" },
-          { time: "1940 - 1955", activity: "ROUND 6" },
-          { time: "1955 - 2010", activity: "ROUND 7" },
-          { time: "2010 - 2025", activity: "ROUND 8" },
-          { time: "2025 - 2040", activity: "ROUND 9" },
-          { time: "2040 - 2140", activity: "PRIZE GIVING" },
+          { time: "1800", activity: "ROUND 1" },
+          { time: "1815", activity: "ROUND 2" },
+          { time: "1830", activity: "ROUND 3" },
+          { time: "1845", activity: "ROUND 4" },
+          { time: "1900", activity: "ROUND 5" },
+          { time: "1915", activity: "BREAK" },
+          { time: "1940", activity: "ROUND 6" },
+          { time: "1955", activity: "ROUND 7" },
+          { time: "2010", activity: "ROUND 8" },
+          { time: "2025", activity: "ROUND 9" },
+          { time: "2040", activity: "PRIZE GIVING" },
         ],
       },
     ],
   },
   {
     number: 5,
-    title: "EVENT 5 - RAPID TEAM",
-    date: "30 MAY 2027",
-    timeControl: "15 + 5",
+    title: "EVENT 5 - CLASSICAL OPEN",
+    date: "31 MAY - 3 JUNE 2027",
+    timeControl: "60 + 30",
     days: [
       {
-        dayTitle: "30 MAY 2027",
+        dayTitle: "31 MAY 2027",
         items: [
-          { time: "0830 - 0900", activity: "PLAYER’S BRIEFING" },
-          { time: "0900 - 1000", activity: "ROUND 1" },
-          { time: "1000 - 1100", activity: "ROUND 2" },
-          { time: "1100 - 1200", activity: "ROUND 3" },
-          { time: "1200 - 1300", activity: "ROUND 4" },
-          { time: "1300 - 1430", activity: "LUNCH" },
-          { time: "1430 - 1530", activity: "ROUND 5" },
-          { time: "1530 - 1630", activity: "ROUND 6" },
-          { time: "1630 - 1730", activity: "ROUND 7" },
-          { time: "1800 - 1900", activity: "PRIZE GIVING" },
+          { time: "1300 - 1400", activity: "PLAYER’S BRIEFING" },
+          { time: "1400 - 1700", activity: "ROUND 1" },
+        ],
+      },
+      {
+        dayTitle: "1 JUNE 2027",
+        items: [
+          { time: "0830 - 1200", activity: "ROUND 2" },
+          { time: "1200 - 1300", activity: "BREAK" },
+          { time: "1300 - 1630", activity: "ROUND 3" },
+          { time: "1630 - 2000", activity: "ROUND 4" },
+        ],
+      },
+      {
+        dayTitle: "2 JUNE 2027",
+        items: [
+          { time: "0830 - 1200", activity: "ROUND 5" },
+          { time: "1200 - 1300", activity: "BREAK" },
+          { time: "1300 - 1630", activity: "ROUND 6" },
+          { time: "1630 - 2000", activity: "ROUND 7" },
+        ],
+      },
+      {
+        dayTitle: "3 JUNE 2027",
+        items: [
+          { time: "0830 - 1200", activity: "ROUND 8" },
+          { time: "1200 - 1430", activity: "BREAK" },
+          { time: "1430 - 1800", activity: "ROUND 9" },
+          { time: "1800 - 2000", activity: "PRIZE GIVING" },
         ],
       },
     ],
@@ -222,12 +222,6 @@ export default function Schedule() {
                 </div>
               ))}
             </div>
-
-            {/* Poster / Graphic Placeholder */}
-            <ImagePlaceholder
-              text={`Event ${event.number} Schedule Poster`}
-              className="w-full h-auto aspect-[4/3] md:aspect-[3/2] object-contain border-none !bg-white/10"
-            />
           </div>
         ))}
       </section>
