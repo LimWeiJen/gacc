@@ -199,7 +199,7 @@ export default function Background() {
         <h2 className="font-bold text-center text-gold text-2xl md:text-2xl tracking-wide leading-tight">OUR SPONSORSHIP PROPOSAL</h2>
         <div className="w-full h-[90vh] max-w-2xl border-2 border-white/20 rounded-xl overflow-hidden mt-8 shadow-2xl aspect-[1/1.4] relative group">
           <iframe 
-            src="/pdf/sample-local-pdf.pdf#toolbar=0" 
+            src="/pdf/SPONSORSHIP PROPOSAL.pdf#toolbar=0" 
             className="w-full h-full bg-white/5"
             title="Sponsorship Proposal PDF" 
           />

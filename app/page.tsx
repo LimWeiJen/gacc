@@ -40,7 +40,7 @@ export default function Home() {
           28TH GACC EVENTS
         </h2>
         
-        <Link href="/events" className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold px-12 py-3 rounded-full uppercase tracking-widest text-sm transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mb-20 inline-block">
+        <Link href="/events" className="bg-linear-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold px-12 py-3 rounded-full uppercase tracking-widest text-sm transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mb-20 inline-block">
           REGISTER NOW!
         </Link>
 
@@ -64,12 +64,12 @@ export default function Home() {
       </section>
 
       {/* Introduction Section */}
-      <section className="relative w-full py-24 px-6 md:px-24 flex items-center justify-center min-h-[60vh] bg-linear-to-r from-white via-[#eeb24266] to-black">
-        <Image src={IntroPhoto} alt="Background Image (Chess players in hall)" className="absolute inset-0 w-full h-full opacity-30 border-none !p-0 object-cover" />
+      <section className="relative w-full py-24 px-6 md:px-24 flex items-center justify-center min-h-[60vh]">
+        <Image src={IntroPhoto} alt="Background Image (Chess players in hall)" className="absolute inset-0 w-full h-full opacity-40 border-none p-0! object-cover" />
         
         <div className="relative z-10 flex flex-col md:flex-row items-center gap-12 w-full max-w-6xl">
           <div className="w-full md:w-1/3 flex justify-center shrink-0">
-            <Image src={Logo} alt="28th GACC Logo" className="w-80 h-80 border-gold text-gold" />
+            <Image src={Logo} alt="28th GACC Logo" className="w-90 h-90 border-gold text-gold bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.9)_0%,rgba(255,255,255,0.4)_45%,transparent_70%)]" />
           </div>
           <div className="w-full md:w-2/3 flex flex-col gap-6">
             <h3 className="font-main-title font-bold text-gold text-3xl md:text-4xl tracking-wide leading-tight">
