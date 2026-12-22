@@ -22,7 +22,7 @@ export default function Accommodation() {
         
         {/* Hotel 1 */}
         <div className="flex flex-col md:flex-row items-center justify-center gap-16 w-full max-w-5xl">
-          <ImagePlaceholder text="Urban Living Residence Logo (UL)" className="w-full max-w-[300px] aspect-square shrink-0" />
+          {/* <ImagePlaceholder text="Urban Living Residence Logo (UL)" className="w-full max-w-[300px] aspect-square shrink-0" />
           <div className="flex flex-col gap-6 items-start w-full md:max-w-md">
             <h3 className="font-main-title text-gold text-3xl font-bold tracking-wider">Urban Living Residence</h3>
             <a href="https://maps.app.goo.gl/TnKNVe8J1GEEfWedA" target="_blank" rel="noopener noreferrer" className="font-content text-white underline hover:text-gold transition-colors text-lg break-all">
@@ -34,12 +34,12 @@ export default function Accommodation() {
             <p className="font-content text-white text-xl mt-2">
               Promo Code: <span className="font-bold">27th GACC 2026</span>
             </p>
-          </div>
+          </div> */}
         </div>
 
         {/* Hotel 2 */}
         <div className="flex flex-col md:flex-row items-center justify-center gap-16 w-full max-w-5xl">
-          <ImagePlaceholder text="Cititel Mid Valley Logo" className="w-full max-w-[300px] aspect-square shrink-0 bg-white" />
+          {/* <ImagePlaceholder text="Cititel Mid Valley Logo" className="w-full max-w-[300px] aspect-square shrink-0 bg-white" />
           <div className="flex flex-col gap-6 items-start w-full md:max-w-md">
             <h3 className="font-main-title text-gold text-3xl font-bold tracking-wider">Cititel, Mid Valley</h3>
             <a href="https://maps.app.goo.gl/22P337Wf7pzKgiFv8" target="_blank" rel="noopener noreferrer" className="font-content text-white underline hover:text-gold transition-colors text-lg break-all">
@@ -51,7 +51,7 @@ export default function Accommodation() {
             <p className="font-content text-white text-xl mt-2">
               Promo Code: <span className="font-bold">GACC26</span>
             </p>
-          </div>
+          </div> */}
         </div>
 
       </section>
