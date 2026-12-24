@@ -51,18 +51,14 @@ export default function Events() {
                 <p className="text-gray-300">150% of the relevant fees</p>
               </div>
               
-              <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mt-2">
+              <a
+                href="https://forms.gle/nVagNHZuzaraNMVc6"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mt-2 inline-flex items-center justify-center w-full max-w-xs"
+              >
                 REGISTER NOW!
-              </button>
-              
-              <div className="mt-8 text-center md:text-left space-y-2 max-w-sm text-gray-300">
-                <p>There are <span className="font-bold text-white">FOUR</span> players from the same University?</p>
-                <p>Fill in the <span className="font-bold text-white">Group Entry Form</span> above to enjoy our special discount!</p>
-              </div>
-              
-              <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)]">
-                GROUP ENTRY FORM
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -85,9 +81,14 @@ export default function Events() {
                 <p className="text-gray-300">13 MAY 2027</p>
               </div>
               
-              <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mt-2">
+              <a
+                href="https://forms.gle/W8teYNpg4zitkGV5A"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mt-2 inline-flex items-center justify-center w-full max-w-xs"
+              >
                 REGISTER NOW!
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -110,9 +111,14 @@ export default function Events() {
                 <p className="text-gray-300">23 MAY 2027</p>
               </div>
               
-              <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mt-2">
+              <a
+                href="https://forms.gle/adrBo9jJ1MzScumr8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mt-2 inline-flex items-center justify-center w-full max-w-xs"
+              >
                 REGISTER NOW!
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -135,9 +141,14 @@ export default function Events() {
                 <p className="text-gray-300">23 MAY 2027</p>
               </div>
               
-              <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mt-2">
+              <a
+                href="https://forms.gle/a7368W36Wwdbrkwa7"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mt-2 inline-flex items-center justify-center w-full max-w-xs"
+              >
                 REGISTER NOW!
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -160,9 +171,14 @@ export default function Events() {
                 <p className="text-gray-300">23 MAY 2027</p>
               </div>
               
-              <button className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] mt-2">
+              <a
+                href="https://forms.gle/TDbyXVaDLrhJauaF6"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-gradient-to-r from-[#F9E29B] to-[#C9933B] hover:opacity-90 text-black font-button font-bold text-sm md:text-base px-8 py-3 rounded-full tracking-wider transition-all shadow-[0_4px_15px_rgba(238,177,66,0.4)] inline-flex items-center justify-center w-full max-w-xs"
+              >
                 REGISTER NOW!
-              </button>
+              </a>
             </div>
           </div>
         </div>
